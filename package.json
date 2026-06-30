@@ -1,0 +1,30 @@
+{
+  "name": "vocal-cli",
+  "version": "0.1.0",
+  "description": "Consumer CLI wrapper for the Vocal gateway.",
+  "type": "module",
+  "bin": {
+    "vocal": "./dist/cli.js"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "doctor": "tsx src/cli.ts doctor",
+    "smoke:doctor": "tsx src/cli.ts doctor --json",
+    "smoke:models": "tsx src/cli.ts models --json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "vocal-lib": "file:../vocal-lib"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
